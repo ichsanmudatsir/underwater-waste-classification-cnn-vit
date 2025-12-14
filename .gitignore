@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Dataset (prevent accidental upload)
+data/
+
+# Model checkpoints
+*.pth
+*.pt
