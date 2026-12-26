@@ -14,9 +14,9 @@ The proposed approach combines a CNN-based feature extractor with a Vision Trans
 
 Key characteristics:
 - Architecture: Hybrid CNN–Vision Transformer
-- CNN backbone: Lightweight convolutional network
-- Transformer: Vision Transformer (ViT) encoder
-- Task: Multi-class underwater waste classification
+- CNN backbone: ResNet-18 (pretrained)
+- Transformer: ViT-Base, patch size 16, 224 × 224 input (pretrained)
+- Task: Two-class underwater waste classification (Plastic, NonPlastic)
 - Framework: PyTorch
 
 ---
@@ -27,7 +27,7 @@ This project uses a **private underwater waste image dataset** collected by the 
 
 The dataset contains **348 images** acquired in marine environments around **Makassar, Indonesia**, representing various types of underwater waste under real-world conditions.
 
-Due to privacy and data ownership considerations, the dataset is not publicly released. Please refer to the `data/README.md` file for additional dataset information.
+Due to privacy and data ownership considerations, the dataset is not publicly released.
 
 ---
 
@@ -38,3 +38,28 @@ Due to privacy and data ownership considerations, the dataset is not publicly re
 - This repository is intended for research demonstration and experimental analysis rather than production deployment.
 
 Main notebook:
+[`notebooks/kode.ipynb`](notebooks/kode.ipynb)
+
+![Example of an annotated underwater image](results/result.png)
+
+---
+
+## How to Run
+
+1. Install the dependencies: `pip install -r requirements.txt`
+2. Prepare images with Pascal VOC annotations in `train` and `valid` folders, and update the dataset paths in the notebook.
+3. Run the notebook. A GPU is recommended.
+
+---
+
+## Associated Paper
+
+Imran Djafar, Indrabayu, and Syafruddin Syarif, "Development of A Deep Learning Hybrid Model for Classification of Plastic Waste Objects in the Coastal Environment," *ICADEIS 2025*. https://doi.org/10.1109/ICADEIS65852.2025.10933237
+
+My role in this project was research assistant (code). I am not an author of the paper.
+
+---
+
+## Contact
+
+**A. Ichsan Mudatsir Lukman**: [LinkedIn](https://www.linkedin.com/in/ichsan-mudatsir-0a2302284) · [ORCID](https://orcid.org/0009-0002-9658-6634) · [GitHub](https://github.com/ichsanmudatsir)

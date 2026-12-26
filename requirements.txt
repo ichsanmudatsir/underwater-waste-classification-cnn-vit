@@ -5,3 +5,6 @@ opencv-python
 matplotlib
 tqdm
 scikit-learn
+timm
+pandas
+pillow
