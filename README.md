@@ -42,7 +42,7 @@ Main notebook:
 
 ![Example of an annotated underwater image](results/result.png)
 
-**Note on the last test cell.** The 50.00% printed there is not a measure of the model. That cell used folder names as class labels, and the two folders contained the same images, so any model would score 50%. The model is being tested again on images that were not used in training.
+**Note on the last test cell.** The 50.00% printed there is not a measure of the model. That cell used folder names as class labels, and the two folders contained the same images, so any model would score 50%.
 
 ---
 
